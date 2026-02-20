@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Story for You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="ambient-bg"></div>
+
+    <main class="main-wrapper">
+        <div class="progress-container">
+            <div class="progress-bar" id="bar"></div>
+        </div>
+
+        <div class="card" id="main-card">
+            <div class="card-left">
+                <div class="photo-box" id="display-photo"></div>
+            </div>
+            
+            <div class="card-right">
+                <div id="text-flow" class="fade-in">
+                    <h1 class="title" id="title">Hi there... 😊</h1>
+                    <p class="message" id="message">I made something special to show you how much you mean to me. Can we take a small walk down memory lane?</p>
+                    
+                    <div class="actions" id="button-area">
+                        <button class="btn btn-next" onclick="nextPage()">Yes, let's go! ✨</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="party-page" class="party-overlay">
+        <div id="confetti-wrap"></div>
+        
+        <div class="party-content">
+            <h1 class="party-title-creative">
+                <span class="line-1">BOOM!</span>
+                <span class="line-2">WE ARE OFFICIAL!</span>
+            </h1>
+            
+            <p class="party-subtext">
+                This is the best choice you've ever made! <br> 
+                Prepare for endless love and fun! 💍🥂
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
